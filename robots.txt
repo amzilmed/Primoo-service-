@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://amzilmed.github.io/Primoo-service-/sitemap.xml
+Sitemap: https://primoo-service.vercel.app/sitemap.xml
