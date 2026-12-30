@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://amzilmed.github.io/Primoo-service-/sitemap.xml

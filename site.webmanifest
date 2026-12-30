@@ -1,0 +1,26 @@
+{
+  "name": "Primoo Service",
+  "short_name": "Primoo",
+  "description": "Surf lessons, excursions, rooms and Agadir airport transfers in Taghazout and Tamraght, Morocco.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0C2D48",
+  "theme_color": "#0C2D48",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
